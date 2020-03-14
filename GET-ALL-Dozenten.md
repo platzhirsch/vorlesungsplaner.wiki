@@ -1,4 +1,4 @@
-[
+`[
   {
     "dozId": 1,
     "dozVorname": "John ",
@@ -44,4 +44,6 @@
     "dozMobil": 56151515,
     "vorlesungenList": []
   }
-]
+]`
+
+
