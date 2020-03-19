@@ -23,3 +23,9 @@ Ralph Decker Katalanisch.
 
 
 ## 3. Anlegen eines Kurses
+
+## 4. Anlegen eines Vorstellungstermines
+`INSERT INTO vorlesungsplaner.termine (ter_datum,ter_von_uhrzeit,ter_bis_uhrzeit,raum_nr,semester_sem_id,vorlesungen_vor_id)
+	VALUES ('2020-02-01','14:30:00','20:00:00',210,2,1);
+`
+
