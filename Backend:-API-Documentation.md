@@ -1,3 +1,4 @@
+Siehe auch: [link](https://github.com/platzhirsch/vorlesungsplaner/wiki/Backend:-Setup-Insomnia)
 # Dozenten
 * GET ALL `http://localhost:8080/dozenten/0` Get all dozent
 * GET `http://localhost:8080/dozenten/{id}` Find dozent by ID (id:Integer)
