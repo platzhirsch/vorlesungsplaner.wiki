@@ -17,4 +17,5 @@
 ***
 `create table termine ( ter_id int not null auto_increment, ter_datum date, ter_von_uhrzeit time, ter_bis_uhrzeit time,  raum_nr int, verfügbar bool, primary key(ter_id) )
 `
+***
 Datenbank Architektur: [Bild](https://imgur.com/G03Y5QE)
