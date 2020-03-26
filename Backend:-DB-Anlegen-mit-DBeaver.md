@@ -9,7 +9,7 @@
 `create table vorlesungen ( vor_id int not null AUTO_INCREMENT, vor_name varchar(50), primary key (vor_id));
 `
 ***
-`create table kurs (kur_id int not null auto_increment, kur_bezeichnung varchar(15), primary key (kur_id));
+`create table kurs (kur_id int not null auto_increment, kur_bez varchar(15), primary key (kur_id));
 `
 ***
 `create table semester (sem_id int not null auto_increment, sem_bez int, primary key(sem_id));
