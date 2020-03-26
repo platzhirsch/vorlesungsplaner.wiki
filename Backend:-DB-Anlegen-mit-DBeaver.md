@@ -19,7 +19,7 @@
 `
 ***
 `
-create table user (user_password varchar(50), user_role boolean);
+create table user (user_id int not null auto_increment, user_password varchar(50), user_role boolean, primary key(user_id));
 `
 ***
 Datenbank Architektur: [Bild](https://imgur.com/G03Y5QE)
