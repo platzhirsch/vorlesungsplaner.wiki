@@ -3,7 +3,7 @@
 `create database vorlesungsplaner;
 `
 ***
-`create table Dozenten (doz_id int not null AUTO_INCREMENT, doz_vorname varchar(30) not null, doz_nachname varchar(30) not null, doz_mail varchar(100), doz_tel int, doz_mobil int, primary key (doz_id));
+`create table Dozenten (doz_id int not null AUTO_INCREMENT, doz_vorname varchar(30) not null, doz_nachname varchar(30) not null, doz_mail varchar(100), doz_tel varchar(20), doz_mobil varchar(20), primary key (doz_id));
 `
 ***
 `create table vorlesungen ( vor_id int not null AUTO_INCREMENT, vor_name varchar(50), primary key (vor_id));
